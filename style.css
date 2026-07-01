@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 20px;
+}
+
+.container {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  color: #2b2d42;
+  margin-bottom: 16px;
+  font-size: 1.8rem;
+}
+
+.instrucoes {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.area-jogo {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#palpite {
+  flex: 1;
+  padding: 10px 12px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+#palpite:focus {
+  border-color: #4facfe;
+}
+
+#btnChutar {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4facfe;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#btnChutar:hover {
+  background-color: #0090e0;
+}
+
+.mensagem {
+  min-height: 28px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #2b2d42;
+  margin-bottom: 8px;
+}
+
+.tentativas {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 16px;
+}
+
+.btn-reiniciar {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2b2d42;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-reiniciar:hover {
+  background-color: #444867;
+}
+
+.sucesso {
+  color: #2e7d32 !important;
+}
+
+.erro {
+  color: #c62828 !important;
+}
